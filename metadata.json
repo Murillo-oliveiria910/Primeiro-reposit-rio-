@@ -1,0 +1,6 @@
+{
+  "name": "CRM de Clientes",
+  "description": "CRM com cadastro manual e via planilha, controle de mensagens enviadas e e-mails respondidos, e exportação de relatórios em PDF.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
